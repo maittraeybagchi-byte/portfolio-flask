@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<h1>Welcome to My Portfolio</h1>
+
+<h2>About Me</h2>
+<p>Hello, I am Maitraey Bagchi. I have completed my B.Tech in Electronics and
+ Communication Engineering in 2025 from RKMGEC.Currently, 
+ I am undergoing Apprenticeship Training at IOCL, 
+ where I am getting hands-on exposure to industrial systems, safety practices, and basic automation concepts.
+I have basic knowledge of PLC (Allen-Bradley), Python, and fundamentals of electronics. 
+and Now i work as a  Python Developer Intern in elevate labs.</p>
+
+<h2>Skills</h2>
+<ul>
+    <li>Python</li>
+    <li>Pandas</li>
+    <li>HTML & CSS</li>
+    <li>Flask</li>
+    <li>PLC</li>
+    <li>MATLAB</li>
+</ul>
+
+<h2>Contact Me</h2>
+<form action="/contact" method="POST">
+    Name:<br>
+    <input type="text" name="name"><br><br>
+    Message:<br>
+    <textarea name="message"></textarea><br><br>
+    <button type="submit">Send</button>
+</form>
+
+</body>
+</html>
